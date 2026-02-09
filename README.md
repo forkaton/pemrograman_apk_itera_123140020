@@ -1,40 +1,22 @@
-This is a Kotlin Multiplatform project targeting Android, Desktop (JVM).
+# Tugas Praktikum Minggu 1 - Pengembangan Aplikasi Mobile
 
-* [/composeApp](./composeApp/src) is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-  - [commonMain](./composeApp/src/commonMain/kotlin) is for code that’s common for all targets.
-  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-    For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-    the [iosMain](./composeApp/src/iosMain/kotlin) folder would be the right place for such calls.
-    Similarly, if you want to edit the Desktop (JVM) specific part, the [jvmMain](./composeApp/src/jvmMain/kotlin)
-    folder is the appropriate location.
+**Nama:** Anselmus Herpin Hasugian  
+**NIM:** 123140020  
+**Kelas:** RA
+**Angkatan:** 2023  
+**Prodi:** Teknik Informatika - ITERA
 
-### Build and Run Android Application
+## Deskripsi Tugas
+Aplikasi Hello World menggunakan Compose Multiplatform (KMP) yang telah dimodifikasi untuk menampilkan:
+1. Sapaan dengan Nama Lengkap.
+2. NIM Mahasiswa.
+3. Platform yang sedang digunakan (Android/Desktop).
 
-To build and run the development version of the Android app, use the run configuration from the run widget
-in your IDE’s toolbar or build it directly from the terminal:
-- on macOS/Linux
-  ```shell
-  ./gradlew :composeApp:assembleDebug
-  ```
-- on Windows
-  ```shell
-  .\gradlew.bat :composeApp:assembleDebug
-  ```
+## Screenshot Aplikasi
 
-### Build and Run Desktop (JVM) Application
+### Tampilan Android
+<img width="1870" height="1091" alt="Screenshot 2026-02-09 083224" src="https://github.com/user-attachments/assets/26d4f062-e02d-4f16-97eb-826fa3b3ff84" />
 
-To build and run the development version of the desktop app, use the run configuration from the run widget
-in your IDE’s toolbar or run it directly from the terminal:
-- on macOS/Linux
-  ```shell
-  ./gradlew :composeApp:run
-  ```
-- on Windows
-  ```shell
-  .\gradlew.bat :composeApp:run
-  ```
 
----
-
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+### Tampilan Desktop (Bonus)
+<img width="1919" height="1139" alt="Screenshot 2026-02-09 083453" src="https://github.com/user-attachments/assets/3acbde57-7720-4137-8495-a30bdd2befae" />
